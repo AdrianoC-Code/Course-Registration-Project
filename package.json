@@ -1,0 +1,25 @@
+{
+  "name": "itec_4010_coursereg",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AdrianoC-Code/ITEC_4010_CourseReg.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/AdrianoC-Code/ITEC_4010_CourseReg/issues"
+  },
+  "homepage": "https://github.com/AdrianoC-Code/ITEC_4010_CourseReg#readme",
+  "dependencies": {
+    "express": "^5.1.0",
+    "express-session": "^1.18.2",
+    "mysql2": "^3.15.3"
+  }
+}

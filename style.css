@@ -1,0 +1,319 @@
+/*
+York Red - #E31837
+York Red Med - #AF0D1A
+York Red Dark - #810001
+York Bright Blue - #3AC2EF
+York Light Blue - #ACE6F8
+York Light Grey - #E1DFDC
+York Pewter - #D6CFCA
+York Grey Med - #B7AEA9
+York Grey Dark - #686260
+*/
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    margin: 0;           
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+
+ .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #E31837;
+    color: white;
+    padding: 15px 25px;
+}
+
+.navbar .logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+}
+
+/* footer */
+footer {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 15px 25px;
+    text-align: center;
+    background: #E31837;
+    color: white;
+}
+
+
+.login-wrapper {
+    display: flex;
+    justify-content: center;   
+    align-items: center;       
+    min-height: calc(100vh - 160px); 
+    padding: 20px;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 400px;
+}
+
+.login-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 32px;
+
+}
+
+
+.login-header {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.login-header h2 {
+    color: #1a202c;
+    font-size: 1.75rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.login-header p {
+    color: #718096;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+/* Form Group */
+.form-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Labels */
+.form-group label {
+    margin-bottom: 6px;
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+/* Input fields */
+.form-group input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+
+.login-btn {
+    width: 100%;
+    background: #AF0D1A;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 24px;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    position: relative;
+    margin-bottom: 24px;
+}
+
+.login-btn:hover {
+    background: #810001;
+}
+
+.submit-btn {
+    width: 100%;
+    background: #AF0D1A;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 24px;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    position: relative;
+    margin-bottom: 24px;
+}
+
+.submit-btn:hover {
+    background: #810001;
+}
+
+
+/* Signup Link */
+.signup-link {
+    text-align: center;
+}
+
+.signup-link p {
+    font-size: 14px;
+}
+
+.card {
+  width: 460px;
+  min-height: 400px;
+  height: auto;      
+
+  background: #D6CFCA;
+  box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px,
+              rgba(0, 0, 0, 0.3) 0px 7px 13px -3px,
+              rgba(0, 0, 0, 0.2) 0px -3px 0px inset;
+  padding: 10px;   
+  box-sizing: border-box;
+}
+
+.cards-wrap {
+    display: flex;
+    padding: 15px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* timetable.html specific styling */
+
+/* Main content wrapper for timetable */
+main.timetable-container {
+    max-width: 1200px;          /* Prevent table from stretching too wide */
+    margin: 20px auto;           /* Center content with top/bottom spacing */
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1); /* subtle shadow */
+    border-radius: 8px;
+}
+
+/* Table styling */
+main.timetable-container table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 20px;
+}
+
+main.timetable-container th,
+main.timetable-container td {
+    border: 1px solid #000;
+    padding: 10px;
+    text-align: center;
+    vertical-align: top;
+}
+
+main.timetable-container th {
+    background-color: #f0f0f0;
+}
+
+main.timetable-container td {
+    min-width: 120px;
+}
+
+main.timetable-container td.course-block {
+    background-color: #cce5ff;
+    font-weight: bold;
+}
+
+/* Heading styling */
+main.timetable-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* ===== My Courses Table ===== */
+#coursesTable {
+    width: 90%;
+    margin: 40px auto;
+    border-collapse: collapse;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+#coursesTable th, #coursesTable td {
+    border: 1px solid #ccc;
+    padding: 10px 12px;
+    text-align: center;
+}
+
+#coursesTable th {
+    background-color: #E31837; /* keep your red header */
+    color: #fff;
+    font-weight: bold;
+}
+
+#coursesTable tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+#coursesTable tr:hover {
+    background-color: #fde2e0; /* subtle highlight on hover */
+}
+
+/* Delete button - keep red */
+#coursesTable button {
+    background-color: #E31837;
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+#coursesTable button:hover {
+    background-color: #c0392b;
+}
+
+/*index.html*/
+#main {
+    padding: 20px;
+    text-align: left;
+}
+
+.faculty {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 5px;
+    padding: 20px;
+    text-align: left;
+}
+
+.info h2{
+    text-align: center;
+}

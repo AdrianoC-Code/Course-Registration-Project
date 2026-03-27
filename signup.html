@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>University Course Registration System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER / NAV -->
+    <header class="navbar">
+        <h1 class="logo">AKMW COURSE REGISTRATION</h1>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="#">Timetable</a></li>
+                <li><a href="login.html">Log In</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main class="login-wrapper">
+        <div class="login-container">
+            <div class="login-card">
+                <div class="login-header">
+                    <h2>Sign Up</h2>
+                    <p>Enter your credentials to register</p>
+                </div>
+                
+                <form class="login-form" id="signupForm" method="POST" action="/registerUser">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="student_no">Student Number</label>
+                        <input type="number" id="student_no" name="student_no">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password">
+                    </div>
+                    <button type="submit" class="submit-btn">
+                        <span class="btn-text">Sign Up</span>
+                        <span class="btn-loader"></span>
+                    </button>
+                </form>
+                <br>
+            </div>
+        </div>
+    </main>
+
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p> AKMW University Course Registration System</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>University Course Registration System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="navbar">
+    <h1 class="logo">AKMW COURSE REGISTRATION</h1>
+    <nav>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="timetable.html">Timetable</a></li>
+            <li><a href="login.html">Log In</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<!-- 1st Row -->
+<div class="cards-wrap">
+    <div class="card course-card" data-course-code="ITEC1000">
+        <div class="course-content">
+            <h3 class="course-title">Introduction to Information Technologies – AP/ITEC-1000 3.00</h3>
+            <p class="course-description">
+                Introduces basic concepts of contemporary information technologies (computers, networks, telecommunications) used
+                to process and store information in organizations. The course material includes both hardware and software 
+                components, which students compare, select and combine to solve information problems.<br>Prerequisites: None.</p>
+
+            <div class="section-select-wrapper">
+                <label>Select Section:</label>
+                <select class="section-select">
+                    <option value="A">Section A — Mon 8:00–11:00</option>
+                    <option value="B">Section B — Mon 9:00–12:00</option>
+                </select>
+            </div>
+            <br>
+            <button class="add-course-btn">Add Course</button>
+            <button class="waitlist-btn">Enter waitlist</button>
+
+            <!-- Seats for the selected section -->
+            <p>Seats available for selected section: <span class="seat-count">0</span></p>
+        </div>
+    </div>
+
+    <div class="card course-card" data-course-code="ITEC1010">
+        <div class="course-content">
+            <h3 class="course-title">Information and Organizations – AP/ITEC-1010 3.00</h3>
+            <p class="course-description">
+                The value and importance of information to organizations, how it is used, stored and processed; emphasizes 
+                the uses of information technologies of various kinds, the benefits of the technologies, and the associated 
+                costs and problems; use of desktop applications.<br>Prerequisites: None.</p>
+
+            <div class="section-select-wrapper">
+                <label>Select Section:</label>
+                <select class="section-select">
+                    <option value="A">Section A — Mon 9:00–12:00</option>
+                    <option value="B">Section B — Wed 8:00–11:00</option>
+                </select>
+            </div>
+            <br>
+            <button class="add-course-btn">Add Course</button>
+            <button class="waitlist-btn">Enter waitlist</button>
+
+            <p>Seats available for selected section: <span class="seat-count">0</span></p>
+        </div>
+    </div>
+
+    <div class="card course-card" data-course-code="ITEC1610">
+        <div class="course-content">
+            <h3 class="course-title">Introduction to Computer Programming – AP/ITEC-1610 3.00</h3>
+            <p class="course-description">
+                This is a first course on computer programming using Python. It introduces elementary data, lists, sets, 
+                tuples and dictionaries. It also introduces the Python program structure control flow, functions, classes, 
+                objects and methods. This course uses simple examples to facilitate the understanding of the programming 
+                language.<br>Prerequisites: None.</p>
+
+            <div class="section-select-wrapper">
+                <label>Select Section:</label>
+                <select class="section-select">
+                    <option value="A">Section A — Wed 12:00–15:00</option>
+                    <option value="B">Section B — Wed 16:00–19:00</option>
+                </select>
+            </div>
+            <br>
+            <button class="add-course-btn">Add Course</button>
+            <button class="waitlist-btn">Enter waitlist</button>
+
+            <p>Seats available for selected section: <span class="seat-count">0</span></p>
+        </div>
+    </div>
+</div><br>
+
+
+<!-- 2nd Row -->
+<div class="cards-wrap">
+    <div class="card course-card" data-course-code="ITEC1620">
+        <div class="course-content">
+            <h3 class="course-title">Object-Based Programming – AP/ITEC-1620 3.00</h3>
+            <p class="course-description">
+                An introduction to problem solving, task decomposition, and algorithm development in the context of 
+                object-oriented and structured programming techniques. Taught in Java, topics include primitive data types, 
+                control structures, simple classes, strings and arrays. The course also introduces object-oriented design 
+                and the use of API's to develop applications from existing classes. <br>Prerequisites: None.</p>
+
+            <div class="section-select-wrapper">
+                <label>Select Section:</label>
+                <select class="section-select">
+                    <option value="A">Section A — Thu 16:00–19:00</option>
+                    <option value="B">Section B — Fri 16:00–19:00</option>
+                </select>
+            </div>
+            <br>
+            <button class="add-course-btn">Add Course</button>
+            <button class="waitlist-btn">Enter waitlist</button>
+
+            <p>Seats available for selected section: <span class="seat-count">0</span></p>
+        </div>
+    </div>
+
+    <div class="card course-card" data-course-code="ITEC2210">
+        <div class="course-content">
+            <h3 class="course-title">System Administration – AP/ITEC-2210 3.00</h3>
+            <p class="course-description">
+                Covers the fundamentals of server administration in both Windows and Linux (or Unix) environments: Gives an 
+                overview of network operating systems and the tasks involved in operating system installation, 
+                configuration and maintenance and introduces the knowledge of shell scripts. <br>Prerequisites: 
+                AP/ITEC 1000 3.00, AP/ITEC 1010 3.00 and AP/ITEC 1620 3.00.</p>
+
+            <div class="section-select-wrapper">
+                <label>Select Section:</label>
+                <select class="section-select">
+                    <option value="A">Section A — Fri 13:00–16:00</option>
+                    <option value="B">Section B — Mon 13:00–16:00</option>
+                </select>
+            </div>
+            <br>
+            <button class="add-course-btn">Add Course</button>
+            <button class="waitlist-btn">Enter waitlist</button>
+
+            <p>Seats available for selected section: <span class="seat-count">0</span></p>
+        </div>
+    </div>
+
+    <div class="card course-card" data-course-code="ITEC2600">
+        <div class="course-content">
+            <h3 class="course-title">Introduction to Analytical Programming – AP/ITEC-2600 3.00</h3>
+            <p class="course-description">
+                The course presents an extension of structured programming concepts covered in ITEC1620. Students are 
+                introduced to new programming environments (e.g., MATLAB) for industrial applications and develop skills 
+                in technical computing, data visualization and simulation.<br>Prerequisites: AP/ITEC 1620 3.00.</p>
+
+            <div class="section-select-wrapper">
+                <label>Select Section:</label>
+                <select class="section-select">
+                    <option value="A">Section A — Tue 19:00–22:00</option>
+                    <option value="B">Section B — Wed 19:00–22:00</option>
+                </select>
+            </div>
+            <br>
+            <button class="add-course-btn">Add Course</button>
+            <button class="waitlist-btn">Enter waitlist</button>
+
+            <p>Seats available for selected section: <span class="seat-count">0</span></p>
+        </div>
+    </div>
+</div><br>
+
+
+<!-- 3rd Row -->
+<div class="cards-wrap">
+    <div class="card course-card" data-course-code="ITEC2610">
+        <div class="course-content">
+            <h3 class="course-title">Object-Oriented Programming – AP/ITEC-2610 3.00</h3>
+            <p class="course-description">
+                A continuation of problem solving and algorithm development in the context of object-oriented programming 
+                techniques. Taught in Java, topics include inheritance, polymorphism, interfaces and events. Object-oriented 
+                design principles are presented in conjunction with applications in graphics and user interface.<br>Prerequisites: AP/ITEC 1620 3.00.</p>
+
+            <div class="section-select-wrapper">
+                <label>Select Section:</label>
+                <select class="section-select">
+                    <option value="A">Section A — Thu 17:00–20:00</option>
+                    <option value="B">Section B — Fri 17:00–20:00</option>
+                </select>
+            </div>
+            <br>
+            <button class="add-course-btn">Add Course</button>
+            <button class="waitlist-btn">Enter waitlist</button>
+
+            <p>Seats available for selected section: <span class="seat-count">0</span></p>
+        </div>
+    </div>
+
+    <div class="card course-card" data-course-code="ITEC2620">
+        <div class="course-content">
+            <h3 class="course-title">Introduction to Data Structures – AP/ITEC-2620 3.00</h3>
+            <p class="course-description">
+                A completion to introductory problem solving and algorithm development. Taught in Java, topics include 
+                linked lists, binary trees, stacks, queues and other elementary data structures. Complexity analysis is 
+                introduced with an emphasis on searching and sorting algorithms.<br>Prerequisites: AP/ITEC 1620 3.00, AP/ITEC 2610 3.00.</p>
+
+            <div class="section-select-wrapper">
+                <label>Select Section:</label>
+                <select class="section-select">
+                    <option value="A">Section A — Mon 07:00–10:00</option>
+                    <option value="B">Section B — Mon 11:00–14:00</option>
+                </select>
+            </div>
+            <br>
+            <button class="add-course-btn">Add Course</button>
+            <button class="waitlist-btn">Enter waitlist</button>
+
+            <p>Seats available for selected section: <span class="seat-count">0</span></p>
+        </div>
+    </div>
+
+    <div class="card course-card" data-course-code="ITEC3010">
+        <div class="course-content">
+            <h3 class="course-title">Systems Analysis and Design I – AP/ITEC-3010 3.00</h3>
+            <p class="course-description">
+                Case studies in the development of information systems; exposing the reasons for success or failure; 
+                IS planning; various IS development methodologies and their strengths and weaknesses; role of the analyst; 
+                analysis project.<br>Prerequisites: AP/ITEC 1000 3.00, AP/ITEC 1010 3.00, AP/ITEC 1620 3.00, AP/ITEC 2610 3.00, AP/ITEC 2620 3.00.</p>
+
+            <div class="section-select-wrapper">
+                <label>Select Section:</label>
+                <select class="section-select">
+                    <option value="A">Section A — Tue 16:00–19:00</option>
+                    <option value="B">Section B — Tue 19:00–22:00</option>
+                </select>
+            </div>
+            <br>
+            <button class="add-course-btn">Add Course</button>
+            <button class="waitlist-btn">Enter waitlist</button>
+
+            <p>Seats available for selected section: <span class="seat-count">0</span></p>
+        </div>
+    </div>
+</div>
+
+
+<h1 style="text-align:center;">My Courses</h1>
+<table id="coursesTable">
+    <thead>
+        <tr>
+            <th>Course Code</th><th>Title</th><th>Section</th><th>Day</th><th>Start</th><th>End</th><th>Room</th><th>Action</th>
+        </tr>
+    </thead>
+    <tbody></tbody>
+</table>
+
+<footer><p> AKMW University Course Registration System</p></footer>
+<script src="coursefunctions.js"></script>
+</body>
+</html>
